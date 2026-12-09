@@ -50,7 +50,8 @@ source, ask whether shared doctrine was available.
    move to code) no matter how strong the model is?
 4. **Horizon and drift.** Does intent framing drift more or less than a
    script over long autonomous runs? *Gap: no long-horizon procedure-vs-intent
-   comparison.*
+   comparison.* Planned long-horizon test, untested so far:
+   [agentic-engineering](https://github.com/eschmitt88/agentic-engineering).
 5. **Author bias.** Do frontier models over-script when they write briefs for
    peers? *Still indirect as of 2026-11-14. The AGENTS.md effect is not
    significant once redundancy with repo docs is accounted for (2602.11988).
